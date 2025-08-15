@@ -1,0 +1,49 @@
+{
+  "name": "srios-lab-styles",
+  "version": "1.0.0",
+  "description": "Una librería CSS moderna, modular y reutilizable basada en utilidades y componentes genéricos",
+  "main": "dist/srios-lab-styles.css",
+  "files": [
+    "dist/",
+    "src/",
+    "README.md"
+  ],
+  "scripts": {
+    "build": "npm run build:css && npm run build:minify",
+    "build:css": "cp src/srios-lab-styles.css dist/",
+    "build:minify": "cleancss -o dist/srios-lab-styles.min.css dist/srios-lab-styles.css",
+    "dev": "npm run build && npm run watch",
+    "watch": "nodemon --watch src --ext css --exec 'npm run build'",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "css",
+    "library",
+    "framework",
+    "utilities",
+    "components",
+    "responsive",
+    "modern",
+    "flexbox",
+    "grid"
+  ],
+  "author": "Tu Nombre <tu@email.com>",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/sriosgit/srios-lab-styles.git"
+  },
+  "bugs": {
+    "url": "https://github.com/sriosgit/srios-lab-styles/issues"
+  },
+  "homepage": "https://github.com/sriosgit/srios-lab-styles#readme",
+  "devDependencies": {
+    "clean-css-cli": "^5.6.0",
+    "nodemon": "^3.0.1"
+  },
+  "browserslist": [
+    "> 1%",
+    "last 2 versions",
+    "not dead"
+  ]
+} 

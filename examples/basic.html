@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Srios Lab Styles - Ejemplo Básico</title>
+    <link rel="stylesheet" href="../dist/srios-lab-styles.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container flex justify-between items-center">
+            <div class="header-brand">
+                <a href="#" class="link">Srios Lab Styles</a>
+            </div>
+            <nav class="header-nav">
+                <a href="#" class="link">Inicio</a>
+                <a href="#" class="link">Componentes</a>
+                <a href="#" class="link">Utilidades</a>
+                <a href="#" class="link">GitHub</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Banner Principal -->
+    <section class="banner">
+        <div class="banner-image">
+            <img src="https://via.placeholder.com/400x400/333/fff?text=Logo" alt="Logo" class="hover-scale">
+        </div>
+        <div class="banner-links">
+            <a href="#" class="link link-underline">Documentación</a>
+            <a href="#" class="link link-underline">GitHub</a>
+            <a href="#" class="link link-underline">NPM</a>
+        </div>
+    </section>
+
+    <!-- Sección de Utilidades -->
+    <section class="section">
+        <h2 class="section-title">Sistema de Utilidades</h2>
+        <div class="container">
+            <div class="grid grid-cols-auto-fit gap-xl">
+                <div class="card">
+                    <h3 class="card-title">Espaciado</h3>
+                    <p class="card-description">Sistema completo de padding y margin</p>
+                    <div class="flex flex-col gap-sm">
+                        <div class="p-sm border">Padding pequeño</div>
+                        <div class="p-md border">Padding mediano</div>
+                        <div class="p-lg border">Padding grande</div>
+                    </div>
+                </div>
+                <div class="card">
+                    <h3 class="card-title">Layout</h3>
+                    <p class="card-description">Flexbox y Grid utilities</p>
+                    <div class="flex flex-col gap-sm">
+                        <div class="flex justify-between">
+                            <span>Izquierda</span>
+                            <span>Derecha</span>
+                        </div>
+                        <div class="flex justify-center">
+                            <span>Centrado</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="card">
+                    <h3 class="card-title">Tipografía</h3>
+                    <p class="card-description">Tamaños y colores de texto</p>
+                    <div class="flex flex-col gap-sm">
+                        <p class="text-lg">Texto grande</p>
+                        <p class="text-secondary">Texto secundario</p>
+                        <p class="text-center">Texto centrado</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección de Componentes -->
+    <section class="section">
+        <h2 class="section-title">Componentes</h2>
+        <div class="container">
+            <div class="grid grid-cols-auto-fit gap-xl">
+                <div class="card">
+                    <h3 class="card-title">Botones</h3>
+                    <p class="card-description">Diferentes estilos de botones</p>
+                    <div class="flex flex-col gap-sm">
+                        <button class="btn">Botón principal</button>
+                        <button class="btn btn-secondary">Botón secundario</button>
+                    </div>
+                </div>
+                <div class="card">
+                    <h3 class="card-title">Enlaces</h3>
+                    <p class="card-description">Estilos de enlaces</p>
+                    <div class="flex flex-col gap-sm">
+                        <a href="#" class="link">Enlace normal</a>
+                        <a href="#" class="link link-secondary">Enlace secundario</a>
+                        <a href="#" class="link link-underline">Enlace subrayado</a>
+                    </div>
+                </div>
+                <div class="card">
+                    <h3 class="card-title">Dropdown</h3>
+                    <p class="card-description">Menús desplegables</p>
+                    <div class="dropdown">
+                        <button class="btn">Menú ▼</button>
+                        <div class="dropdown-menu">
+                            <a href="#" class="dropdown-item">Opción 1</a>
+                            <a href="#" class="dropdown-item">Opción 2</a>
+                            <a href="#" class="dropdown-item">Opción 3</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección de Formularios -->
+    <section class="section">
+        <h2 class="section-title">Formularios</h2>
+        <div class="container-sm">
+            <form class="flex flex-col gap-lg">
+                <div class="flex flex-col gap-sm">
+                    <label for="name">Nombre</label>
+                    <input type="text" id="name" class="p-md border rounded-md" placeholder="Tu nombre">
+                </div>
+                <div class="flex flex-col gap-sm">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" class="p-md border rounded-md" placeholder="tu@email.com">
+                </div>
+                <div class="flex flex-col gap-sm">
+                    <label for="message">Mensaje</label>
+                    <textarea id="message" class="p-md border rounded-md" rows="5" placeholder="Tu mensaje"></textarea>
+                </div>
+                <button type="submit" class="btn">Enviar mensaje</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="section">
+        <div class="container text-center">
+            <p class="text-secondary">© 2024 Srios Lab Styles. Creado con ❤️</p>
+            <div class="flex justify-center gap-lg mt-lg">
+                <a href="#" class="link link-secondary">Documentación</a>
+                <a href="#" class="link link-secondary">GitHub</a>
+                <a href="#" class="link link-secondary">NPM</a>
+            </div>
+        </div>
+    </footer>
+</body>
+</html> 
